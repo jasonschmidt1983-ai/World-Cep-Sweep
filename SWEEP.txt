@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>World Cup Sweep Live</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #0b1c3d, #040b1f);
+    color: white;
+}
+
+header {
+    background: linear-gradient(90deg, #004aad, #00c6ff);
+    padding: 20px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.container {
+    display: flex;
+}
+
+.main { width: 75%; padding: 20px; }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: linear-gradient(160deg, #122c5c, #091835);
+    padding: 14px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(0,198,255,0.5);
+}
+
+.name {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+li {
+    list-style: none;
+    margin: 5px 0;
+    display: flex;
+    align-items: center;
+}
+
+.flag {
+    width: 20px;
+    margin-right: 8px;
+}
+
+/* leaderboard */
+.leaderboard {
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+th {
+    color: #00c6ff;
+}
+
+input {
+    width: 60px;
+    padding: 5px;
+    background: #091835;
+    color: white;
+    border: 1px solid #00c6ff;
+}
+
+/* spares */
+.spares {
+    width: 25%;
+    background: #050f25;
+    padding: 20px;
+    border-left: 2px solid #1e3a8a;
+}
+</style>
+</head>
+
+<body>
+
+<header>🏆 World Cup Sweep – Live Leaderboard</header>
+
+<div class="container">
+
+<div class="main">
+
+<div class="grid">
+
+<!-- PLAYER CARDS -->
+<div class="card"><div class="name">Allison</div>
+<li><img class="flag" src="https://flagcdn.com/w20/au.png">Australia</li>
+<li><img class="flag" src="https://flagcdn.com/w20/ci.png">Ivory Coast</li>
+<li><img class="flag" src="https://flagcdn.com/w20/no.png">Norway</li>
+<li><img class="flag" src="https://flagcdn.com/w20/ch.png">Switzerland</li>
+</div>
+
+<div class="card"><div class="name">AP</div>
+<li><img class="flag" src="https://flagcdn.com/w20/ba.png">Bosnia</li>
+<li><img class="flag" src="https://flagcdn.com/w20/uy.png">Uruguay</li>
+<li><img class="flag" src="https://flagcdn.com/w20/us.png">USA</li>
+<li><img class="flag" src="https://flagcdn.com/w20/ar.png">Argentina</li>
+</div>
+
+<div class="card"><div class="name">Bec</div>
+<li><img class="flag" src="https://flagcdn.com/w20/kr.png">South Korea</li>
+<li><img class="flag" src="https://flagcdn.com/w20/cw.png">Curacao</li>
+<li><img class="flag" src="https://flagcdn.com/w20/cz.png">Czech Republic</li>
+<li><img class="flag" src="https://flagcdn.com/w20/cv.png">Cape Verde</li>
+</div>
+
+<div class="card"><div class="name">Chrissy</div>
+<li><img class="flag" src="https://flagcdn.com/w20/de.png">Germany</li>
+<li><img class="flag" src="https://flagcdn.com/w20/sa.png">Saudi Arabia</li>
+<li><img class="flag" src="https://flagcdn.com/w20/za.png">South Africa</li>
+<li><img class="flag" src="https://flagcdn.com/w20/br.png">Brazil</li>
+</div>
+
+<div class="card"><div class="name">Daniel</div>
+<li><img class="flag" src="https://flagcdn.com/w20/fr.png">France</li>
+<li><img class="flag" src="https://flagcdn.com/w20/at.png">Austria</li>
+<li><img class="flag" src="https://flagcdn.com/w20/uz.png">Uzbekistan</li>
+<li><img class="flag" src="https://flagcdn.com/w20/be.png">Belgium</li>
+</div>
+
+<div class="card"><div class="name">Jason</div>
+<li><img class="flag" src="https://flagcdn.com/w20/tr.png">Turkey</li>
+<li><img class="flag" src="https://flagcdn.com/w20/py.png">Paraguay</li>
+<li><img class="flag" src="https://flagcdn.com/w20/cd.png">DR Congo</li>
+<li><img class="flag" src="https://flagcdn.com/w20/eg.png">Egypt</li>
+</div>
+
+<div class="card"><div class="name">Kase</div>
+<li><img class="flag" src="https://flagcdn.com/w20/ma.png">Morocco</li>
+<li><img class="flag" src="https://flagcdn.com/w20/co.png">Colombia</li>
+<li><img class="flag" src="https://flagcdn.com/w20/nz.png">New Zealand</li>
+<li><img class="flag" src="https://flagcdn.com/w20/jp.png">Japan</li>
+</div>
+
+<div class="card"><div class="name">Niall</div>
+<li><img class="flag" src="https://flagcdn.com/w20/nl.png">Netherlands</li>
+<li><img class="flag" src="https://flagcdn.com/w20/se.png">Sweden</li>
+<li><img class="flag" src="https://flagcdn.com/w20/gh.png">Ghana</li>
+<li><img class="flag" src="https://flagcdn.com/w20/hr.png">Croatia</li>
+</div>
+
+<div class="card"><div class="name">Reuben</div>
+<li><img class="flag" src="https://flagcdn.com/w20/pa.png">Panama</li>
+<li><img class="flag" src="https://flagcdn.com/w20/es.png">Spain</li>
+<li><img class="flag" src="https://flagcdn.com/w20/dz.png">Algeria</li>
+<li><img class="flag" src="https://flagcdn.com/w20/iq.png">Iraq</li>
+</div>
+
+<div class="card"><div class="name">Sarah</div>
+<li><img class="flag" src="https://flagcdn.com/w20/gb-sct.png">Scotland</li>
+<li><img class="flag" src="https://flagcdn.com/w20/sn.png">Senegal</li>
+<li><img class="flag" src="https://flagcdn.com/w20/tn.png">Tunisia</li>
+<li><img class="flag" src="https://flagcdn.com/w20/ec.png">Ecuador</li>
+</div>
+
+<div class="card"><div class="name">Tom</div>
+<li><img class="flag" src="https://flagcdn.com/w20/ir.png">Iran</li>
+<li><img class="flag" src="https://flagcdn.com/w20/jo.png">Jordan</li>
+<li><img class="flag" src="https://flagcdn.com/w20/pt.png">Portugal</li>
+<li><img class="flag" src="https://flagcdn.com/w20/qa.png">Qatar</li>
+</div>
+
+</div>
+
+<!-- LEADERBOARD -->
+<div class="leaderboard">
+<h2>Live Leaderboard</h2>
+
+<table id="leaderboard">
+<tr><th>Name</th><th>Points</th></tr>
+</table>
+
+</div>
+
+</div>
+
+<div class="spares">
+<h2>Spares</h2>
+<li>Mexico</li>
+<li>Haiti</li>
+<li>England</li>
+<li>Canada</li>
+</div>
+
+</div>
+
+<script>
+const players = [
+"Allison","AP","Bec","Chrissy","Daniel",
+"Jason","Kase","Niall","Reuben","Sarah","Tom"
+];
+
+function loadScores() {
+    let scores = JSON.parse(localStorage.getItem("scores")) || {};
+    let table = document.getElementById("leaderboard");
+    table.innerHTML = "<tr><th>Name</th><th>Points</th></tr>";
+
+    players.sort((a,b)=>(scores[b]||0)-(scores[a]||0));
+
+    players.forEach(name=>{
+        let score = scores[name] || 0;
+
+        let row = document.createElement("tr");
+
+        let nameCell = document.createElement("td");
+        nameCell.innerText = name;
+
+        let scoreCell = document.createElement("td");
+        let input = document.createElement("input");
+        input.value = score;
+
+        input.onchange = () => {
+            scores[name] = parseInt(input.value) || 0;
+            localStorage.setItem("scores", JSON.stringify(scores));
+            loadScores();
+        };
+
+        scoreCell.appendChild(input);
+
+        row.appendChild(nameCell);
+        row.appendChild(scoreCell);
+
+        table.appendChild(row);
+    });
+}
+
+loadScores();
+</script>
+
+</body>
+</html>
